@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="15" fill="#F97316" />
+  <rect x="2" y="2" width="60" height="60" rx="13" stroke="#0A0A0A" stroke-opacity="0.18" stroke-width="2" />
+
+  <!-- Top-left finder -->
+  <rect x="10" y="10" width="18" height="18" rx="4.5" fill="#FFFFFF" />
+  <rect x="15.5" y="15.5" width="7" height="7" rx="1.8" fill="#0A0A0A" />
+
+  <!-- Top-right finder -->
+  <rect x="36" y="10" width="18" height="18" rx="4.5" fill="#FFFFFF" />
+  <rect x="41.5" y="15.5" width="7" height="7" rx="1.8" fill="#0A0A0A" />
+
+  <!-- Bottom-left finder -->
+  <rect x="10" y="36" width="18" height="18" rx="4.5" fill="#FFFFFF" />
+  <rect x="15.5" y="41.5" width="7" height="7" rx="1.8" fill="#0A0A0A" />
+
+  <!-- Bottom-right geometric grid -->
+  <rect x="36" y="36" width="8" height="8" rx="2" fill="#0A0A0A" />
+  <rect x="46" y="36" width="8" height="8" rx="2" fill="#FFFFFF" />
+  <rect x="36" y="46" width="8" height="8" rx="2" fill="#FFFFFF" />
+  <rect x="46" y="46" width="8" height="8" rx="2" fill="#0A0A0A" />
+</svg>
