@@ -124,10 +124,10 @@ export default function LandingPage() {
 
           <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12">
             <div className="flex flex-col gap-6 lg:col-span-6">
-              <Badge variant="outline" className="w-fit gap-2 py-1 pr-3 pl-2">
+              {/* <Badge variant="outline" className="w-fit gap-2 py-1 pr-3 pl-2">
                 <span className="size-2 rounded-full bg-primary" />
                 <span>{TOOLS.length} everyday tools · 100% in-browser · free forever</span>
-              </Badge>
+              </Badge> */}
 
               <h1 className="text-4xl font-bold tracking-tight text-balance text-foreground sm:text-5xl lg:text-6xl">
                 Simple daily tools,{" "}
